@@ -1,0 +1,112 @@
+<!-- frontend/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocialMedia - Connect with the world</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="theme-toggle">
+        <button id="themeSwitch" class="theme-btn">
+            <i class="fas fa-moon"></i>
+        </button>
+        <button id="languageToggle" class="lang-btn">
+            <span class="lang-en">EN</span>
+            <span class="lang-bn" style="display: none;">বাং</span>
+        </button>
+    </div>
+
+    <div class="landing-container">
+        <div class="landing-content">
+            <div class="landing-left">
+                <h1 class="logo" data-i18n="appName">SocialMedia</h1>
+                <h2 class="tagline" data-i18n="tagline">Connect with friends and the world around you</h2>
+                <div class="features">
+                    <div class="feature-item">
+                        <i class="fas fa-users"></i>
+                        <span data-i18n="feature1">See friends' posts and updates</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-image"></i>
+                        <span data-i18n="feature2">Share photos and videos</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-comment"></i>
+                        <span data-i18n="feature3">Connect with people worldwide</span>
+                    </div>
+                </div>
+            </div>
+            <div class="landing-right">
+                <div class="auth-card glass">
+                    <div class="auth-tabs">
+                        <button class="tab-btn active" data-tab="login" data-i18n="login">Login</button>
+                        <button class="tab-btn" data-tab="signup" data-i18n="signup">Sign Up</button>
+                    </div>
+                    
+                    <!-- Login Form -->
+                    <form id="loginForm" class="auth-form active">
+                        <div class="input-group">
+                            <i class="fas fa-envelope"></i>
+                            <input type="email" id="loginEmail" placeholder=" " required>
+                            <label for="loginEmail" data-i18n="email">Email</label>
+                        </div>
+                        <div class="input-group">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" id="loginPassword" placeholder=" " required>
+                            <label for="loginPassword" data-i18n="password">Password</label>
+                        </div>
+                        <button type="submit" class="auth-btn" data-i18n="login">Login</button>
+                        <div class="auth-links">
+                            <a href="#" data-i18n="forgotPassword">Forgot Password?</a>
+                        </div>
+                    </form>
+                    
+                    <!-- Signup Form -->
+                    <form id="signupForm" class="auth-form">
+                        <div class="input-group">
+                            <i class="fas fa-user"></i>
+                            <input type="text" id="signupFullName" placeholder=" " required>
+                            <label for="signupFullName" data-i18n="fullName">Full Name</label>
+                        </div>
+                        <div class="input-group">
+                            <i class="fas fa-at"></i>
+                            <input type="text" id="signupUsername" placeholder=" " required>
+                            <label for="signupUsername" data-i18n="username">Username</label>
+                        </div>
+                        <div class="input-group">
+                            <i class="fas fa-envelope"></i>
+                            <input type="email" id="signupEmail" placeholder=" " required>
+                            <label for="signupEmail" data-i18n="email">Email</label>
+                        </div>
+                        <div class="input-group">
+                            <i class="fas fa-phone"></i>
+                            <input type="tel" id="signupPhone" placeholder=" ">
+                            <label for="signupPhone" data-i18n="phone">Phone (Optional)</label>
+                        </div>
+                        <div class="input-group">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" id="signupPassword" placeholder=" " required>
+                            <label for="signupPassword" data-i18n="password">Password</label>
+                        </div>
+                        <div class="input-group">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" id="signupConfirmPassword" placeholder=" " required>
+                            <label for="signupConfirmPassword" data-i18n="confirmPassword">Confirm Password</label>
+                        </div>
+                        <button type="submit" class="auth-btn" data-i18n="signup">Sign Up</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div id="toastContainer" class="toast-container"></div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
